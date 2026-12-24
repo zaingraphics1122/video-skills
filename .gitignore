@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+luts/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.filter.txt
+*.trf
