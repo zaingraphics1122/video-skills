@@ -13,8 +13,10 @@
      <ellipse cx="356" cy="304" rx="15" ry="20" fill="#4a2a18"/>
      <ellipse cx="356" cy="306" rx="8" ry="12" fill="#120a06"/>
      <circle cx="362" cy="294" r="6" fill="#fff"/><circle cx="350" cy="314" r="3" fill="#fff"/><path d="M280 390 Q300 376 320 390" stroke="#2a1c16" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M378 330 q8 16 0 22 q-8 -6 0 -22z" fill="#6cc6ff" stroke="#2a1c16" stroke-width="3"/>
-  <!-- quiff: short sides, tall front swept up to the right -->
-  <path d="M186 280 Q176 222 198 188 Q206 146 246 132 Q252 80 316 64 Q392 50 432 102 Q448 140 426 186 Q420 230 416 280
-           Q408 240 394 220 Q372 196 336 206 Q304 192 270 206 Q236 200 214 226 Q198 246 186 280 Z" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M432 102 Q450 92 452 70 Q440 92 420 90" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M270 100 Q320 74 392 82 M252 146 Q308 112 400 120 M300 178 Q350 150 412 158" stroke="#3a2a25" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+  <!-- hair: rounded full pompadour swept up and right, short faded sides -->
+  <path d="M186 284 Q178 236 192 204 L206 208 Q204 246 196 284Z" fill="#3a2a25" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M414 284 Q422 236 408 204 L394 208 Q396 246 404 284Z" fill="#3a2a25" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M194 236 Q190 186 222 160 Q240 116 296 102 Q364 88 404 118 Q438 144 428 188 Q424 214 410 236
+           Q400 216 380 210 Q362 226 330 222 Q304 212 278 222 Q248 218 228 230 Q210 238 194 236 Z" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M228 232 Q238 198 286 190 Q312 188 330 198 Q296 196 268 210 Q248 220 240 240 Z" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M250 150 Q300 116 372 120 M232 190 Q290 150 398 160 M300 206 Q350 186 412 196" stroke="#3a2a25" stroke-width="6" fill="none" stroke-linecap="round"/></svg>

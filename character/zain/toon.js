@@ -56,11 +56,13 @@ function head(expr){
   <path d="M184 262 Q182 352 232 402 Q268 434 300 436 Q332 434 368 402 Q418 352 416 262 Q414 176 300 172 Q186 176 184 262Z" fill="${C.skin}" ${S}/>
   <path d="M196 292 Q202 368 250 412 Q220 376 214 300Z" fill="${C.skinD}" opacity=".35"/>
   ${face(expr)}
-  <!-- quiff: short sides, tall front swept up to the right -->
-  <path d="M186 280 Q176 222 198 188 Q206 146 246 132 Q252 80 316 64 Q392 50 432 102 Q448 140 426 186 Q420 230 416 280
-           Q408 240 394 220 Q372 196 336 206 Q304 192 270 206 Q236 200 214 226 Q198 246 186 280 Z" fill="${C.hair}" ${S}/>
-  <path d="M432 102 Q450 92 452 70 Q440 92 420 90" fill="${C.hair}" ${S}/>
-  <path d="M270 100 Q320 74 392 82 M252 146 Q308 112 400 120 M300 178 Q350 150 412 158" stroke="${C.hairL}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  <!-- hair: rounded full pompadour swept up and right, short faded sides -->
+  <path d="M186 284 Q178 236 192 204 L206 208 Q204 246 196 284Z" fill="${C.hairL}" ${S}/>
+  <path d="M414 284 Q422 236 408 204 L394 208 Q396 246 404 284Z" fill="${C.hairL}" ${S}/>
+  <path d="M194 236 Q190 186 222 160 Q240 116 296 102 Q364 88 404 118 Q438 144 428 188 Q424 214 410 236
+           Q400 216 380 210 Q362 226 330 222 Q304 212 278 222 Q248 218 228 230 Q210 238 194 236 Z" fill="${C.hair}" ${S}/>
+  <path d="M228 232 Q238 198 286 190 Q312 188 330 198 Q296 196 268 210 Q248 220 240 240 Z" fill="${C.hair}" ${S}/>
+  <path d="M250 150 Q300 116 372 120 M232 190 Q290 150 398 160 M300 206 Q350 186 412 196" stroke="${C.hairL}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
 }
 
 function body(pose){
