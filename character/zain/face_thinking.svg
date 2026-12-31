@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 40 300 420" width="900" height="1260">
+  <!-- ears -->
+  <ellipse cx="180" cy="300" rx="20" ry="28" fill="#c48a5c" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="420" cy="300" rx="20" ry="28" fill="#c48a5c" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M178 290 q8 10 0 22" stroke="#a66e45" stroke-width="4" fill="none"/><path d="M422 290 q-8 10 0 22" stroke="#a66e45" stroke-width="4" fill="none"/>
+  <!-- face: round with soft pointed chin -->
+  <path d="M184 262 Q182 352 232 402 Q268 434 300 436 Q332 434 368 402 Q418 352 416 262 Q414 176 300 172 Q186 176 184 262Z" fill="#c48a5c" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196 292 Q202 368 250 412 Q220 376 214 300Z" fill="#a66e45" opacity=".35"/>
+  <ellipse cx="222" cy="348" rx="17" ry="9" fill="#e9876f" opacity=".55"/><ellipse cx="378" cy="348" rx="17" ry="9" fill="#e9876f" opacity=".55"/><path d="M298 330 Q306 346 296 350" stroke="#a66e45" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M264 366 Q282 352 300 360 Q318 352 336 366 Q318 362 300 368 Q282 362 264 366Z" fill="#1b1412"/>
+    <path d="M284 394 Q300 390 316 394 Q320 418 300 428 Q280 418 284 394Z" fill="#1b1412"/><path d="M216 254 L266 252" stroke="#1b1412" stroke-width="11" stroke-linecap="round"/><path d="M334 240 Q360 226 384 242" stroke="#1b1412" stroke-width="11" fill="none" stroke-linecap="round"/><ellipse cx="244" cy="300" rx="22" ry="26" fill="#ffffff" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+     <ellipse cx="252" cy="304" rx="15" ry="20" fill="#4a2a18"/>
+     <ellipse cx="252" cy="306" rx="8" ry="12" fill="#120a06"/>
+     <circle cx="258" cy="294" r="6" fill="#fff"/><circle cx="246" cy="314" r="3" fill="#fff"/><ellipse cx="356" cy="300" rx="22" ry="30" fill="#ffffff" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+     <ellipse cx="364" cy="304" rx="15" ry="20" fill="#4a2a18"/>
+     <ellipse cx="364" cy="306" rx="8" ry="12" fill="#120a06"/>
+     <circle cx="370" cy="294" r="6" fill="#fff"/><circle cx="358" cy="314" r="3" fill="#fff"/><path d="M282 382 Q304 374 324 384" stroke="#2a1c16" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- quiff: short sides, tall front swept up to the right -->
+  <path d="M186 280 Q176 222 198 188 Q206 146 246 132 Q252 80 316 64 Q392 50 432 102 Q448 140 426 186 Q420 230 416 280
+           Q408 240 394 220 Q372 196 336 206 Q304 192 270 206 Q236 200 214 226 Q198 246 186 280 Z" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M432 102 Q450 92 452 70 Q440 92 420 90" fill="#1b1412" stroke="#2a1c16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M270 100 Q320 74 392 82 M252 146 Q308 112 400 120 M300 178 Q350 150 412 158" stroke="#3a2a25" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
